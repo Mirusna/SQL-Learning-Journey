@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SQL Learning Journey
 
 This repository contains my daily SQL learning, practice queries, and exercises.
@@ -24,3 +25,7 @@ Topics Covered:
 
 ## Goal
 To improve my SQL knowledge through daily learning and hands-on practice.
+=======
+# SQL-Learning-Journey
+My daily SQL learning and practical exercises
+>>>>>>> 8bc8af29b9a145af92021481cff258d7bfadf333
