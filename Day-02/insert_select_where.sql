@@ -83,3 +83,5 @@ WHERE join_date IS NOT NULL;
 SELECT *
 FROM workers
 WHERE join_date = '2021-03-15';
+
+-- End of Day 02: INSERT, SELECT and WHERE
